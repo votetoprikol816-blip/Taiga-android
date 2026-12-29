@@ -1,0 +1,3 @@
+plugins{id 'com.android.application'}
+android{namespace 'ru.taiga.train'; compileSdk 34
+defaultConfig{applicationId 'ru.taiga.train'; minSdk 24; targetSdk 34; versionCode 1; versionName '1.0'}}
